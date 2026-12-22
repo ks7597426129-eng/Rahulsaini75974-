@@ -1,0 +1,6 @@
+{
+  "name": "StreamFree",
+  "description": "Ad-free dark-mode video streaming app with local playlists, subscriptions, watch history, comments, and optional YouTube Data API v3 live feed support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

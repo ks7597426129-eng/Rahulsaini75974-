@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_canvas">#FF0F0F0F</color>
+    <color name="surface_nav">#FF141414</color>
+    <color name="surface_elevated">#FF272727</color>
+    <color name="accent_crimson">#FFFF2D46</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFF1F1F1</color>
+</resources>
